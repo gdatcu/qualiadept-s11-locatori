@@ -1,0 +1,24 @@
+{
+  "name": "qualiadept-s11-locatori",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QualiAdept QA Automation Bootcamp – Sesiunea 11: Filosofia Localizatorilor",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "playwright test",
+    "test:tracker": "playwright test --project=task-tracker-chromium --project=task-tracker-firefox --project=task-tracker-webkit",
+    "test:exemple": "playwright test --project=s11-exemple",
+    "test:todomvc": "playwright test --project=todomvc",
+    "test:saucedemo": "playwright test --project=saucedemo",
+    "test:lab": "playwright test --project=locator-lab",
+    "test:tema": "playwright test --project=tema",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "check:hygiene": "node scripts/check-hygiene.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^22.0.0",
+    "serve": "^14.2.0"
+  }
+}
