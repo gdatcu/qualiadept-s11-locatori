@@ -8,6 +8,7 @@ const Q = `['"\`]`;
 const REGULI = [
   { regex: new RegExp(`\\.locator\\(\\s*${Q}\\/\\/`), mesaj: 'XPath în locator' },
   { regex: /xpath=/, mesaj: 'XPath explicit' },
+  { regex: /\bcss=/, mesaj: 'CSS explicit' },
   { regex: new RegExp(`\\.locator\\(\\s*${Q}[.#]`), mesaj: 'clasă sau ID CSS' },
   {
     regex: new RegExp(`\\.locator\\(\\s*${Q}(?:div|ul|li|span|button|input)\\b`),
